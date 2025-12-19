@@ -1,0 +1,20 @@
+{
+  "name": "tp-js-jenk",
+  "version": "1.0.0",
+  "description": "JavaScript project with managed interface",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/",
+    "build": "echo 'Build completed'"
+  },
+  "keywords": ["javascript", "jenkins"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0"
+  }
+}
